@@ -30,7 +30,7 @@ orange - d96635
         <td align="center"><img src=""></td>
         <td align="center"><b>Glass Magnifier</b></td>
         <td align="center">Increases $\color{#efd27b}\textsf{base damage}$.</td>
-        <td align="center"><p>Increases $\color{#efd27b}\textsf{base damage}$ by $\color{#efd27b}\textsf{5} $\color{#555555}\textsf{(+2 per stack)}$.</p></td>
+        <td align="center"><p>Increases $\color{#efd27b}\textsf{base damage}$ by $\color{#efd27b}\textsf{5}$ $\color{#555555}\textsf{(+2 per stack)}$.</p></td>
     </tr>
 </tbody>
 <tbody>
