@@ -38,7 +38,7 @@ orange - d96635
         <td align="center"><img src=""></td>
         <td align="center"><b>Thin Wings</b></td>
         <td align="center">Reloads a $\color{#efd27b}\textsf{skill}$ and increases movement speed</c> when interacting with an object.</td>
-        <td align="center"><p>When interacting with an object, increases $\color{#efd27b}\textsf{movement speed}$ by 15% $\color{#555555}\textsf{(+8% per stack)}$, and reduces cooldown</c> of a random skill by 10%</c> for 10 seconds</c>.</p></td>
+        <td align="center"><p>When interacting with an object, increases $\color{#efd27b}\textsf{movement speed}$ by 15% $\color{#555555}\textsf{(+8 per stack)}$, and reduces cooldown</c> of a random skill by 10%</c> for 10 seconds</c>.</p></td>
     </tr>
 </tbody>
 <tbody>
