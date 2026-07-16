@@ -1,7 +1,5 @@
 Актуальная справочная страница DeerItems. Нажмите на категорию, чтобы раскрыть или скрыть её.
 
-> Тексты и спрайты предметов берутся из репозитория мода. Скрытые служебные и деактивирующие предметы намеренно исключены.
-
 <details>
 <summary><strong>Белые предметы</strong> (24)</summary>
 
@@ -105,8 +103,8 @@
 
 | Sprite | Artifact | Pickup | Description |
 |:--:|---|---|---|
-| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/artifacts/ArtefactOfTechnician.png" width="48" alt="Техник"> | **Техник** | Артефакт Техника | На локации становится больше дронов. Чем больше игроков, тем больше дронов. |
-| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/artifacts/ArtefactOfDroneman.png" width="48" alt="Дронмен"> | **Дронмен** | Артефакт Дронмена | Выживший, превратившийся в дрона, сохраняет свои вещи. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/artifacts/ArtefactOfTechnicianLogo.png" width="48" alt="Техник"> | **Техник** | Артефакт Техника | На локации становится больше дронов. Чем больше игроков, тем больше дронов. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/artifacts/ArtefactOfDronemanLogo.png" width="48" alt="Дронмен"> | **Дронмен** | Артефакт Дронмена | Выживший, превратившийся в дрона, сохраняет свои вещи. |
 
 </details>
 
@@ -115,7 +113,7 @@
 
 | Sprite | Object | Description |
 |:--:|---|---|
-| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/Interactables/StandingRequisitionChoice.png" width="96" alt="Standing Requisition Chest"> | **Standing Requisition Chest** | Created by Standing Requisition. Choose one of two offered items for free, then buy an item of the same tier from the remaining slot. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/Interactables/StandingRequisitionChestPing.png" width="96" alt="Standing Requisition Chest"> | **Standing Requisition Chest** | Created by Standing Requisition. Choose one of two offered items for free, then buy an item of the same tier from the remaining slot. |
 
 </details>
 
