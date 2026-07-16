@@ -1,287 +1,137 @@
-<!---
-[text]
-yellow - #efd27b
-blue   - #319ad2
-green  - #7eb686
-red    - #cf6666
-purple - #ab6ac7
-gray   - #555555
--->
-<!---
-[item]
-green  - 75b458
-red    - c9273d
-orange - d96635
--->
+# DeerItems Wiki
 
-<table>
-    <thead>
-        <tr>
-            <th align="center">Sprite</th>
-            <th align="center">Item</th>
-            <th align="center">Pickup</th>
-            <th align="center">Description</th>
-        </tr>
-    </thead>
+Current content reference for DeerItems. Click a category to expand or collapse it.
 
+> Item text and sprites are sourced from the mod repository. Hidden helper/deactivation items are intentionally excluded.
 
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Glass Magnifier</b></td>
-        <td align="center">Increases base damage.</td>
-        <td align="center"><p>Increases base damage by 5 (+2 per stack).</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Thin Wings</b></td>
-        <td align="center">Reloads a skill and increases movement speed when interacting with an object.</td>
-        <td align="center"><p>When interacting with an object, increases movement speed by 15% (+8 per stack), and reduces cooldown of a random skill by 10% for 10 seconds.</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Massacre Curse</b></td>
-        <td align="center">Killing enemies increases damage and armor.</td>
-        <td align="center"><p>Killing an enemy grants 1 stack of 'Massacre' for 2.5 seconds (+2.5 seconds). Increases damage and armor by 3%.</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Magma Fragment</b></td>
-        <td align="center">Chance to ignite an enemy.</td>
-        <td align="center"><p>10% (+10% per stack) chance to ignite enemies, dealing 30% TOTAL damage over 5 seconds.</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Ice Mixture</b></td>
-        <td align="center">Chance to freeze enemies.</td>
-        <td align="center"><p>7% (+5% per stack) chance to slow movement speed and attack speed of enemies by 30% for 3 seconds.</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Gear Feather</b></td>
-        <td align="center">Increases jump height.</td>
-        <td align="center"><p>Increases jump height by 7% (7% per stack).</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Fear Eyes</b></td>
-        <td align="center">Eyes are afraid, but hands still do the work.</td>
-        <td align="center"><p>Increases damage by 15(+10 per stack). Breaks when health drops below 15%.</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Rhinoplasty</b></td>
-        <td align="center">What does a surgeon do with the leftover skin?</td>
-        <td align="center"><p>Killing every 4 enemies grants 1 stack of 'skin'. After 10 seconds all 'skin pieces' will be absorbed, giving you 40 (+20 per stack) health for each 'skin' stack.</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Green Tea</b></td>
-        <td align="center">Slightly increases regeneration and maximum health.</td>
-        <td align="center"><p>Increases health regeneration by 0.42 (+0.42 per stack) units. Increases maximum health pool by 4% (+4% per stack).</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Gold Bar</b></td>
-        <td align="center">Grants gold at the start of a stage.</td>
-        <td align="center"><p>Upon entering a stage grants $33 (+22 per stack). Increases over time.</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Gift of Purity</b></td>
-        <td align="center">The third skill recharges faster and grants barrier</td>
-        <td align="center"><p>Reduces cooldown of the third skill by 15%(+10% per stack). Using the third skill grants 25(+10 per stack) barrier points.</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Gravity Loop</b></td>
-        <td align="center">Heals when you are at death’s door</td>
-        <td align="center"><p>When health drops below 35%, restores 50% health. Breaks after use.</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Obereg</b></td>
-        <td align="center">Russian faith</td>
-        <td align="center"><p>When health falls below 50%, increases armor by 30 (+30 per stack).</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Shield Generator</b></td>
-        <td align="center">Grants a shield</td>
-        <td align="center"><p>Grants a shield equal to 10% (+5% per stack) of maximum health.</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>AtG Missile Mk. 0</b></td>
-        <td align="center">Chance to fire a missile</td>
-        <td align="center"><p>On hit, you have a 7% chance (+7% per stack) to launch a missile dealing 75% TOTAL damage.</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Sporebloom</b></td>
-        <td align="center">Chance to release poison on kill.</td>
-        <td align="center"><p>On killing an enemy, has a 44% chance to release a poison cloud dealing 60% (+60% per stack) damage over 5 seconds.</p></td>
-    </tr>
-</tbody>
+<details>
+<summary><strong>White items</strong> (24)</summary>
 
+| Sprite | Item | Pickup | Description |
+|:--:|---|---|---|
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/AtGMissileMk0.png" width="48" alt="Air-to-Ground Missile Mk. 0"> | **Air-to-Ground Missile Mk. 0** | Chance to fire a missile | On hit, you have a 7% chance (+7% per stack) to launch a missile dealing 75% TOTAL damage. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/BountyTag.png" width="48" alt="Bounty"> | **Bounty** | Play a no-hit run for money. | Earn $2 (+$2 per stack) per kill, plus $1 for each consecutive kill without taking damage, up to +$10. Taking damage resets the streak. The reward increases over time. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/CheatDeath.png" width="48" alt="Cheat Death"> | **Cheat Death** | Spread damage out over time as bleed. | 10% (+5% per stack) of damage taken is spread over 5 seconds as bleed damage. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/Concentration.png" width="48" alt="Concentration"> | **Concentration** | Being out of danger empowers your next hit. | After taking no damage for 3 seconds, your next attack hits 60% (+60% per stack) harder. Consumed on hit. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/ElephantGun.png" width="48" alt="Elephant Gun"> | **Elephant Gun** | Deal extra damage to bosses. | Deal +15% (+15% per stack) more damage and gain +10% Critical Chance (+10% per stack) against bosses. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/FacetedJade.png" width="48" alt="Faceted Jade"> | **Faceted Jade** | Reduces damage from the first hit. | Increases armor by 45 (+45 per stack) while you are out of danger. After taking damage, the bonus remains for 3 seconds. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/FearEyes.png" width="48" alt="Eyes of Fear"> | **Eyes of Fear** | Deals extra damage. Breaks at low health. | Increases damage by 15(+10 per stack). Breaks when health drops below 40%. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/GearFeather.png" width="48" alt="Gear Feather"> | **Gear Feather** | Increases jump height. | Increases jump height by 7% (7% per stack). |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/GiftPurity.png" width="48" alt="Gift of Purity"> | **Gift of Purity** | The third skill recharges faster and grants barrier | Reduces cooldown of the third skill by 15%(+10% per stack). Using the third skill grants a temporary barrier for 1.5%(+0.5% per stack) of your maximum health per second of the skill's base cooldown. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/GlassMagnifier.png" width="48" alt="Glass Magnifier"> | **Glass Magnifier** | Increases drone base damage. | Increases drone base damage by 4 (+3 per stack). |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/GoldBar.png" width="48" alt="Gold Bar"> | **Gold Bar** | Grants gold at the start of a stage. | Upon entering a stage grants $33 (+22 per stack). Increases over time. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/GravityLoop.png" width="48" alt="Gravity Loop"> | **Gravity Loop** | Heals when you are at death's door | When health drops below 35%, restores 70% health. Breaks after use. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/HeavyLungs.png" width="48" alt="Heavy Lungs"> | **Heavy Lungs** | Improves drone survivability. | Increases drone maximum health and regeneration by 15% (+15% per stack). |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/IceMixture.png" width="48" alt="Ice Mixture"> | **Ice Mixture** | Chance to freeze enemies. | 7% (+5% per stack) chance to slow movement speed and attack speed of enemies by 30% for 3 seconds. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/MagmaFragment.png" width="48" alt="Magma Fragment"> | **Magma Fragment** | Your drones can ignite enemies. | Your drones have a 10% (+10% per stack) chance to ignite enemies, dealing 30% TOTAL damage once per second for 5 seconds. Maximum 2 burns (+1 per stack) active at once. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/MassacreCurse.png" width="48" alt="Massacre Curse"> | **Massacre Curse** | Killing enemies increases damage and armor. | Killing an enemy grants 1 stack of 'Massacre' for 2.5 seconds (+2.5 seconds). Increases damage and armor by 3%. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/Obereg.png" width="48" alt="Obereg"> | **Obereg** | The lower your health, the greater your survivability. | When health falls below 50%, increases armor by 20 (+20 per stack). |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/BloodyDividends.png" width="48" alt="Bloody Dividends"> | **Bloody Dividends** | Gold for pain. More pain, more gold. | On taking damage from an enemy, gain $6 (+$6 per stack). If the hit removes more than 25% of your maximum health, gain twice as much. Increases over time. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/Rhinoplasty.png" width="48" alt="Rhinoplasty"> | **Rhinoplasty** | Killing to heal. | Killing every 3 enemies grants 1 'skin', up to 3 (+2 per stack). After 10 seconds, each 'piece of skin' is absorbed and restores 40 (+20 per stack) health. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/ShieldGenerator.png" width="48" alt="Shield Generator"> | **Shield Generator** | Your drones gain a shield | Your drones gain a shield equal to 10% (+10% per stack) of their maximum health. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/SporeOBloom.png" width="48" alt="Sporebloom"> | **Sporebloom** | Chance to release poison on kill. | On killing an enemy, has a 44% chance to release a poison cloud dealing 60% (+60% per stack) damage over 5 seconds. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/Tankbuster.png" width="48" alt="Tankbuster"> | **Tankbuster** | Periodic crushing blow to enemy health. | Every 5 seconds, your next hit deals an additional 100% (+70% per stack) of base damage and 4% (+2% per stack) of the enemy's maximum health. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/ThinWings.png" width="48" alt="Thin Wings"> | **Thin Wings** | Reloads a skill and increases movement speed when interacting with an object. | When interacting with an object, increases movement speed by 15% (+8% per stack), and reduces cooldown of a random skill by 10% for 10 seconds. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/UnfocusPrisma.png" width="48" alt="Defocused Prism"> | **Defocused Prism** | Increases damage to distant enemies. | Increases damage to enemies more than 8 meters away by 40% (+40% per stack). |
 
+</details>
 
+<details>
+<summary><strong>Green items</strong> (23)</summary>
 
+| Sprite | Item | Pickup | Description |
+|:--:|---|---|---|
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/Accountant.png" width="48" alt="Accountant"> | **Accountant** | Speeds up attack after using equipment. | Activating equipment increases attack speed for 6 seconds (+3 seconds per stack). The bonus depends on the equipment's base cooldown, up to 60%. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/AssemblyBlueprint.png" width="48" alt="Assembly Blueprint"> | **Assembly Blueprint** | Chance to duplicate purchased drones and rebuild dead ones. | 20% (+20% per stack) chance to duplicate a drone on purchase. 10% (+10% per stack) chance to rebuild a drone when it dies, returning it with 50% health. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/BloodyRelic.png" width="48" alt="Bloody Relic"> | **Bloody Relic** | Bloodlust increases attack speed. | Dealing damage has a 10% (+10% per stack) chance to grant bloodlust, which increases attack speed by 5% for 8 seconds. Effect can stack up to 5 (+1 per stack) times. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/BombardierSwarm.png" width="48" alt="Bombardier Swarm"> | **Bombardier Swarm** | Summons a bombardier drone that drops dynamite on enemies. | Summons a bombardier drone. Every 10 seconds, it drops dynamite dealing 250% (+125% per stack) base damage in a 150 radius and stunning enemies for 1 second. Your nearby drones also drop dynamite. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/BountyContract.png" width="48" alt="Bounty Contract"> | **Bounty Contract** | Execute elites and earn gold. | Instantly kills an elite monster below 12% (+12% per stack) health. Every elite monster kill grants $15 (+$15 per stack). Gold increases over time. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/CashbackChip.png" width="48" alt="Cashback Chip"> | **Cashback Chip** | Get gold back on every purchase. | Refunds 10% (+10% per stack) of the gold spent on any purchase. In addition, the first chest (+10% per stack) each stage is free.<br>Each Cashback Chip increases the chance to open a chest for free by 10%. The number of free chests is unlimited. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/CharlatansDie.png" width="48" alt="Charlatan's Die"> | **Charlatan's Die** | Roll the die to cheat a chest. | The first chest each stage has a 35% (+20% per stack) chance to grant an additional higher-rarity item. No more than 3 additional items can drop. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/ContagionBarb.png" width="48" alt="Contagion Barb"> | **Contagion Barb** | Hits cause disease, which spreads after death. | 8% (+8% per stack) chance on hit to infect an enemy with disease, dealing 90% TOTAL damage over 4 seconds. Killing an infected enemy transfers the disease to 1 (+1 per stack) nearest enemy. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/CoolGlasses.png" width="48" alt="Cool Glasses"> | **Cool Glasses** | Critical hits create a sun. | Increases critical hit chance by 5%. On a critical hit creates a solar strike, dealing 20% (+20% per stack) TOTAL damage in a 2m radius. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/DeepcoreGK2.png" width="48" alt="Deepcore GK2"> | **Deepcore GK2** | ROCK AND STONE! | Grants 5% shield for each drone. Gives 'Bosco', which periodically fires at enemies, dealing 5% damage and slowing them. Number of targets: 2 (+2 per stack), target range: 10m (+1m per stack). Bosco's fire rate depends on attack speed. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/GoldenSneakers.png" width="48" alt="Golden Sneakers"> | **Golden Sneakers** | Grants movement speed based on your current gold. | Grants up to +50% movement speed based on your current gold. Reaches the cap at 700 gold (-50% gold per stack). Scales over time. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/Golemshot.png" width="48" alt="Golemshot"> | **Golemshot** | Using interactables wakes a golem sentry. | Activating any interactable deploys a golem turret for 30s that fires at the nearest enemy within ~250 every 0.75s for 100% damage (+50% per stack). Up to 1 (+1 per stack) golem at once. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/GreenTea.png" width="48" alt="Green Tea"> | **Green Tea** | Slightly increases regeneration and maximum health. | Increases health regeneration by 0.546 (+0.546 per stack) units. Increases maximum health pool by 6.8% (+6.8% per stack). |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/LaughingFungus.png" width="48" alt="Laughing Fungus"> | **Laughing Fungus** | Standing still creates a healing zone. | After standing still for 1 second, you create a zone that every second heals all allies within 3 meters (+1.5m per stack) for 6% (+3% per stack) of your maximum health. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/LootFever.png" width="48" alt="Loot Fever"> | **Loot Fever** | Picking up items boosts your stats. | Picking up an item increases all main stats for 20 seconds (+20 seconds per stack). The bonus depends on the rarity of the find and stacks up to 15% (+15% per stack). |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/MagicMissile.png" width="48" alt="Magic Missile"> | **Magic Missile** | Your primary skill fires a magic missile. Recharges over time. | Activating your primary skill creates a magic missile that deals 120% (+60% per stack) base damage and pierces up to 4 enemies. Holds up to 4 (+2 per stack) missiles. Each missile recharges in 2.5 seconds. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/NewtonsMechanism.png" width="48" alt="Newton's Mechanism"> | **Newton's Mechanism** | Electricity is not a toy for children. | While you have a shield, grants +5 armor (+5 per stack). When the shield breaks, releases a stunning pulse for 150% (+125% per stack) base damage, plus 125% (+100% per stack) of maximum shield. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/RadialAlloy.png" width="48" alt="Radial Alloy"> | **Radial Alloy** | Heals upon taking damage. | After taking damage, heals for 12 (+12 per stack) HP. Healing can offset incoming damage no lower than 5 HP. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/ReserveCapacitor.png" width="48" alt="Reserve Capacitor"> | **Reserve Capacitor** | Grants an extra equipment charge. | Holds an additional equipment charge (+1 per stack). Each reserve charge recharges over 2x the equipment's cooldown. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/SeaFossil.png" width="48" alt="Sea Fossil"> | **Sea Fossil** | A pitiful semblance of strength. | Using equipment Restores 120% (+50% per stack) health from cooldown time. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/ShadowShield.png" width="48" alt="Shadow Shield"> | **Shadow Shield** | Do not attack enemies while you are in shadow. | Upon entering a new stage, grants shadow for 30(+10 per stack) seconds, increases movement speed by 20%(+10% per stack), and armor by 40(+20 per stack). If the player attacks, the effect dissipates. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/StandingRequisition.png" width="48" alt="Standing Requisition"> | **Standing Requisition** | Each stage delivers a choice of items. | At the start of each stage, a delivery crate appears with a choice of 2 items (79%/20%/1%). Take one item for free and the other for money. More items increase the rarity odds. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sGreenItems/Totemetry.png" width="48" alt="Totemetry"> | **Totemetry** | Periodically creates a totem that increases attack speed and heals in a large radius. | Every 2 minutes creates a totem lasting 45 seconds, which heals allies in a 7.5m radius (+2m per stack) for 2% (+2% per stack) of their maximum health. The appearance of the totem increases attack speed by 10%. |
 
+</details>
 
+<details>
+<summary><strong>Red items</strong> (16)</summary>
 
+| Sprite | Item | Pickup | Description |
+|:--:|---|---|---|
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/ArmySurplus.png" width="48" alt="Army Surplus"> | **Army Surplus** | Gain a combat drone and reinforce your drones. | Deploys a combat drone. Drones gain 60% (+60% per stack) damage. 25% of the player's additional healing is passed to drones. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/CascadeFailure.png" width="48" alt="Cascade Failure"> | **Cascade Failure** | Infect enemies and detonate shared damage. | Infect up to 4 (+2 per stack) enemies. 50% of damage you deal to infected goes into a shared buffer. Every 3 seconds, all infected take 100% of the damage in the buffer. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/Community.png" width="48" alt="Community"> | **Community** | The heart of (most of) the Terraria community. | For each item, you gain 1% (+1% per stack) to all stats. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/TwistedOpinion.png" width="48" alt="Twisted Opinion"> | **Twisted Opinion** | Healing is amplified and stored as soul energy that strikes with skulls. | Healing is increased by 75% (+50% per stack). 100% (+75% per stack) of healing is stored as soul energy. When soul energy reaches 10% of your maximum health, a skull is released, dealing 150% of the stored soul energy. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/Dombra.png" width="48" alt="Dombra"> | **Dombra** | Chance to summon eagle wings on hit. | On hit, you have a 20% chance to summon berkut wings to your left and right, together dealing 122% TOTAL damage (+122% per stack). |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/EyeDiamond.png" width="48" alt="Diamond Eye"> | **Diamond Eye** | Critical damage strikes harder | Increases critical hit chance by 10% and critical hit damage by 150% (+100% per stack). |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/LeackedCapacitor.png" width="48" alt="Leaking Capacitor"> | **Leaking Capacitor** | Periodic wave that energizes allies and empowers drones. | All drones gain +15% (+15% per stack) attack speed. Every 15 seconds (-20% per stack), releases a wave that energizes allies for 7 seconds. Energizing grants +30% attack and movement speed. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/IngrownIdol.png" width="48" alt="Ingrown Idol"> | **Ingrown Idol** | Feeds on kills and, when sated, looses a beast to hunt for you. | Each kill feeds the idol: a normal enemy gives 1 offering, an elite gives 2, and a boss gives 3. Every 30 offerings, the idol summons a powerful beast that hunts enemies for 45 seconds and deals 200% damage (+50% per stack). After 20 minutes, the value of offerings is halved (0.5 / 1 / 2). |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/Maslenitsa.png" width="48" alt="Maslenitsa"> | **Maslenitsa** | Increases armor. Grants armor for items that provide armor. | Increases armor by 15 (+15 per stack). Additionally grants 2 (+3 per stack) armor for each of: 'Hard Times', 'Reflective Armor', 'Huge Cone', 'Obereg', 'Shadow Shield', 'Faceted Jade', 'Newton's Mechanism'. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/MosquitoNet.png" width="48" alt="Mosquito Net"> | **Mosquito Net** | Shoot down projectiles and periodically block a hit. | Every 0.5 seconds, shoots down 2 (+2 per stack) enemy projectiles within 5m (recharge scales with attack speed). Every 7 seconds (-10% per stack), fully blocks one incoming hit if it deals more than 10% of current health. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/OrbitalLens.png" width="48" alt="Orbital Lens"> | **Orbital Lens** | Chance to call a meteor on hit. | 3% (+2% per stack) chance on hit to call a meteor for 800% (+250% per stack) base damage. The more damage you deal, the higher the chance and meteor damage (decays over time). |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/RavenousVine.png" width="48" alt="Ravenous Vine"> | **Ravenous Vine** | Nearby enemies feed the vine; when ripe it blooms: area damage and healing. | Enemies within 2 meters (+1 meter per stack) feed the vine. Every 0.5 seconds, it deals 70% (+30% per stack) base damage to all nearby enemies. The more enemies are nearby, the faster the vine ripens. When ripe, it explodes for 400% (+200% per stack) base damage and heals for 12% maximum health (+6% per stack). |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/RiftBeacon.png" width="48" alt="Rift Beacon"> | **Rift Beacon** | Survive a deadly hit by tearing open a rift. | Dropping below 25% health grants a barrier for 25% of maximum health and opens a rift around you for 8 seconds. The rift periodically knocks enemies back within 7 meters, and each kill extends it by 1 second. After triggering, the beacon breaks and repairs at the start of each stage. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/RustMite.png" width="48" alt="Rust Mite"> | **Rust Mite** | Hits make enemies take more damage. | On hit, has a 100% chance to apply Rust. Each stack of Rust permanently increases damage the target takes from any source by +4% (+4% per stack). |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/ShineOSun.png" width="48" alt="Shine, O Sun"> | **Shine, O Sun** | Chance to create a sun when killing enemies. | On killing an enemy, has a 22% chance to create a scorching sun, dealing 5% of the enemy's maximum health within a 12m radius (+2.5m per stack) for 5 seconds. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/VioletFrenzy.png" width="48" alt="Violet Frenzy"> | **Violet Frenzy** | Killing an elite sends you into a frenzy with near-instant cooldowns. | Killing an elite monster sends you into a berserker state for 8 seconds (+6 seconds per stack). Berserker increases movement speed by 30%, and using a skill reduces the cooldown of other skills by 50%. |
 
+</details>
 
+<details>
+<summary><strong>Equipment</strong> (5)</summary>
 
+| Sprite | Item | Pickup | Description |
+|:--:|---|---|---|
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sEquipments/Annihilator.png" width="48" alt="Annihilator"> | **Annihilator** | Fire a charge that zaps, then detonates. | On use, launches a slow charge that strikes nearby enemies with lightning, dealing up to 222% damage per second. On contact it detonates in a huge explosion with a 22-meter radius, dealing 2222% damage. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sEquipments/Hunger.png" width="48" alt="Hunger"> | **Hunger** | Open a black hole that pulls enemies in. | On use, launch a black hole that drifts forward and pulls enemies toward its center for 10 seconds. Deals no damage; bosses are immune. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sEquipments/SoulJar.png" width="48" alt="Soul Jar"> | **Soul Jar** | Summon a shadow assassin that blinks between enemies. | On use, summons a shade for 13 seconds that blinks to the nearest enemy and deals 133% damage. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sEquipments/OneArmyMan.png" width="48" alt="One Army Man"> | **One Army Man** | Against legions, we will send you alone. Rip and tear until they are exhausted! | On use, BFG begins playing for 30 seconds. For the first 22 seconds, increases attack speed and damage by 50%, and each kill restores 1.5% of maximum health. For the duration, the number of enemies on the map increases significantly. Summoned enemies grant no experience and yield less gold. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sEquipments/TacticalVisor.png" width="48" alt="Tactical Visor"> | **Tactical Visor** | Briefly gain guaranteed crits. | On use, gain +100% Critical Chance for 8 seconds. |
 
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Sea Fossil</b></td>
-        <td align="center">A pitiful semblance of strength.</td>
-        <td align="center"><p>Using equipment Restores 200% (+100% per stack) health from cooldown time. Reduces equipment cooldown by 10% (+10% per stack).</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Shadow Shield</b></td>
-        <td align="center">If you gaze long into the abyss, the abyss will begin to gaze into you.</td>
-        <td align="center"><p>Upon entering a new stage, grants invulnerability for 30(+10 per stack) seconds, increases movement speed by 20%(+10% per stack), and armor by 40(+20 per stack). If the player attacks, the effect dissipates.</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Accountant</b></td>
-        <td align="center">Speeds up attack after using equipment.</td>
-        <td align="center"><p>Activating equipment grants you +50% attack speed for 6 seconds (+3 seconds per stack).</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Bloody Relic</b></td>
-        <td align="center">Bloodlust increases attack speed.</td>
-        <td align="center"><p>Dealing damage has a 10% (+10% per stack) chance to grant bloodlust, which increases attack speed by 5% for 8 seconds. Effect can stack up to 5 (+1 per stack) times.</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Newton’s Mechanism</b></td>
-        <td align="center">Electricity is not a toy for children.</td>
-        <td align="center"><p>When the player takes damage, enemies within 2.5m (+2.5m per stack) receive reflected 300% (+100% per stack) damage. Up to 15 (+10 per stack) enemies take damage.</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Cool Glasses</b></td>
-        <td align="center">Critical hits create a sun.</td>
-        <td align="center"><p>Increases critical hit chance by 5%. On a critical hit creates a solar strike, dealing 20% (+20% per stack) TOTAL damage in a 2m radius.</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Deepcore GK2</b></td>
-        <td align="center">ROCK AND STONE!</td>
-        <td align="center"><p>Gives ‘Bosco’, which periodically fires at enemies, dealing 10% damage. Each hit increases movement speed by 0.5%. Number of targets: 2 (+1 per stack), target range: 10m (+1m per stack). Bosco’s fire rate depends on attack speed.</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Totemetry</b></td>
-        <td align="center">Periodically creates a totem that increases attack speed and heals in a large radius.</td>
-        <td align="center"><p>Every 2 minutes creates a totem lasting 45 seconds, which heals allies in a 7.5m radius (+2m per stack) for 2% (+2% per stack) of their maximum health every 3 seconds. The appearance of the totem increases attack speed by 10%.</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Radial Alloy</b></td>
-        <td align="center">Heals upon taking damage.</td>
-        <td align="center"><p>After taking damage, heals for 10 (+5 per stack) HP. Healing can offset incoming damage no lower than 5 HP.</p></td>
-    </tr>
-</tbody>
+</details>
 
+<details>
+<summary><strong>Artifacts</strong> (2)</summary>
 
+| Sprite | Artifact | Pickup | Description |
+|:--:|---|---|---|
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/artifacts/ArtefactOfTechnician.png" width="48" alt="Technician"> | **Technician** | Artifact of the Technician | More drones appear in the stage. The more players there are, the more drones appear. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/artifacts/ArtefactOfDroneman.png" width="48" alt="Droneman"> | **Droneman** | Artifact of Droneman | When a survivor becomes a drone, it inherits that survivor's items. |
 
+</details>
 
+<details>
+<summary><strong>Objects</strong> (1)</summary>
 
+| Sprite | Object | Description |
+|:--:|---|---|
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/Interactables/StandingRequisitionChest.png" width="96" alt="Standing Requisition Chest"> | **Standing Requisition Chest** | Created by Standing Requisition. Choose one of two offered items for free, then buy an item of the same tier from the remaining slot. |
 
+</details>
 
+<details>
+<summary><strong>Actors</strong> (1)</summary>
 
+| Sprite | Actor | Description |
+|:--:|---|---|
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/actor/cernunnos/cernunnos.png" width="96" alt="Cernunnos"> | **Cernunnos** | Ally summoned by Ingrown Idol. It taunts nearby enemies, attacks them in melee, and remains for 45 seconds. |
 
+</details>
 
+---
 
-
-
-
-
-
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Community</b></td>
-        <td align="center">The heart of (most of) the Terraria community.</td>
-        <td align="center"><p>For each item, you gain 1% (+1% per stack) to all stats.</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Diamond Eye</b></td>
-        <td align="center">Critical damage strikes harder</td>
-        <td align="center"><p>Increases critical hit chance by 10% and critical hit damage by 150% (+100% per stack).</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Maslenitsa</b></td>
-        <td align="center">Increases armor. Grants armor for items that provide armor.</td>
-        <td align="center"><p>Increases armor by 25 (+25 per stack). Additionally grants 2 (+2 per stack) armor for each of: ‘Hard Times’, ‘Reflective Armor’, ‘Huge Cone’, ‘Amulet’, ‘Shadow Shield’.</p></td>
-    </tr>
-</tbody>
-<tbody>
-    <tr>
-        <td align="center"><img src=""></td>
-        <td align="center"><b>Shine, O Sun</b></td>
-        <td align="center">Chance to create a sun when killing enemies.</td>
-        <td align="center"><p>On killing an enemy, has a 22% chance to create a scorching sun, dealing 5% of the enemy’s maximum health within a 12m radius (+2.5m per stack) for 5 seconds.</p></td>
-    </tr>
-</tbody>
-</table>
+Last generated from the current settings/ItemManifest.lua and language/english.json.
