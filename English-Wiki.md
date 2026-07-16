@@ -1,5 +1,3 @@
-# DeerItems Wiki
-
 Current content reference for DeerItems. Click a category to expand or collapse it.
 
 > Item text and sprites are sourced from the mod repository. Hidden helper/deactivation items are intentionally excluded.
@@ -129,7 +127,3 @@ Current content reference for DeerItems. Click a category to expand or collapse 
 | <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/actor/cernunnos/cernunnos.png" width="96" alt="Cernunnos"> | **Cernunnos** | Ally summoned by Ingrown Idol. It taunts nearby enemies, attacks them in melee, and remains for 45 seconds. |
 
 </details>
-
----
-
-Last generated from the current settings/ItemManifest.lua and language/english.json.
