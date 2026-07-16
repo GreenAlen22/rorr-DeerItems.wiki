@@ -1,7 +1,5 @@
 Current content reference for DeerItems. Click a category to expand or collapse it.
 
-> Item text and sprites are sourced from the mod repository. Hidden helper/deactivation items are intentionally excluded.
-
 <details>
 <summary><strong>White items</strong> (24)</summary>
 
