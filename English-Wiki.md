@@ -105,8 +105,8 @@ Current content reference for DeerItems. Click a category to expand or collapse 
 
 | Sprite | Artifact | Pickup | Description |
 |:--:|---|---|---|
-| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/artifacts/ArtefactOfTechnician.png" width="48" alt="Technician"> | **Technician** | Artifact of the Technician | More drones appear in the stage. The more players there are, the more drones appear. |
-| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/artifacts/ArtefactOfDroneman.png" width="48" alt="Droneman"> | **Droneman** | Artifact of Droneman | When a survivor becomes a drone, it inherits that survivor's items. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/artifacts/ArtefactOfTechnicianLogo.png" width="48" alt="Technician"> | **Technician** | Artifact of the Technician | More drones appear in the stage. The more players there are, the more drones appear. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/artifacts/ArtefactOfDronemanLogo.png" width="48" alt="Droneman"> | **Droneman** | Artifact of Droneman | When a survivor becomes a drone, it inherits that survivor's items. |
 
 </details>
 
@@ -115,7 +115,7 @@ Current content reference for DeerItems. Click a category to expand or collapse 
 
 | Sprite | Object | Description |
 |:--:|---|---|
-| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/Interactables/StandingRequisitionChoice.png" width="96" alt="Standing Requisition Chest"> | **Standing Requisition Chest** | Created by Standing Requisition. Choose one of two offered items for free, then buy an item of the same tier from the remaining slot. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/Interactables/StandingRequisitionChestPing.png" width="96" alt="Standing Requisition Chest"> | **Standing Requisition Chest** | Created by Standing Requisition. Choose one of two offered items for free, then buy an item of the same tier from the remaining slot. |
 
 </details>
 
