@@ -99,7 +99,7 @@ Current content reference for DeerItems. Click a category to expand or collapse 
 </details>
 
 <details>
-<summary><strong>Artifacts</strong> (3)</summary>
+<summary><strong>Artifacts</strong> (5)</summary>
 
 | Sprite | Artifact | Pickup | Description |
 |:--:|---|---|---|
