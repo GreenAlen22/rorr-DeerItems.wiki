@@ -99,14 +99,14 @@ Current content reference for DeerItems. Click a category to expand or collapse 
 </details>
 
 <details>
-<summary><strong>Artifacts</strong> (2)</summary>
+<summary><strong>Artifacts</strong> (3)</summary>
 
 | Sprite | Artifact | Pickup | Description |
 |:--:|---|---|---|
-| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/artifacts/ArtefactOfTechnicianLogo.png" width="48" alt="Technician"> | **Technician** | Artifact of the Technician | More drones appear in the stage. The more players there are, the more drones appear. |
-| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/artifacts/ArtefactOfDronemanLogo.png" width="48" alt="Droneman"> | **Droneman** | Artifact of Droneman | When a survivor becomes a drone, it inherits that survivor's items. |
-| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/artifacts/ArtefactOfStormLogo.png" width="48" alt="Storm"> | **Storm** | Artifact of Storm | Lightning strikes near the players. Lightning strikes take away 5% of your maximum health. Items enhance the storm. |
-| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/artifacts/ArtefactOfVictoryLogo.png" width="48" alt="Victory"> | **Victory** | Artifact of Victory | Defeating the teleporter boss revives fallen players at full health. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/artifacts/ArtifactOfTechnicianLogo.png" width="48" alt="Technician"> | **Technician** | Artifact of the Technician | More drones appear in the stage. The more players there are, the more drones appear. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/artifacts/ArtifactOfDronemanLogo.png" width="48" alt="Droneman"> | **Droneman** | Artifact of Droneman | When a survivor becomes a drone, it inherits that survivor's items. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/artifacts/ArtifactOfStormLogo.png" width="48" alt="Storm"> | **Storm** | Artifact of Storm | Lightning strikes near the players. Lightning strikes take away 5% of your maximum health. Items enhance the storm. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/artifacts/ArtifactOfVictoryLogo.png" width="48" alt="Victory"> | **Victory** | Artifact of Victory | Defeating the teleporter boss revives fallen players at full health. |
 | <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/artifacts/ArtifactOfStagnationLogo.png" width="48" alt="Stagnation"> | **Stagnation** | Artifact of Stagnation | The difficulty timer is disabled. During a teleporter event, the timer grows x5 faster. |
 
 </details>
@@ -125,15 +125,15 @@ Current content reference for DeerItems. Click a category to expand or collapse 
 
 | Sprite | Actor | Description |
 |:--:|---|---|
-| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/actor/cernunnos/cernunnos.png" width="96" alt="Cernunnos"> | **Cernunnos** | Ally summoned by Ingrown Idol. It taunts nearby enemies, attacks them in melee, and remains for 45 seconds. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/actor/sCernunnos/cernunnos.png" width="96" alt="Cernunnos"> | **Cernunnos** | Ally summoned by Ingrown Idol. It taunts nearby enemies, attacks them in melee, and remains for 45 seconds. |
 
 </details>
 <details>
-<summary><strong>Elites</strong> (1)</summary>
+<summary><strong>Elites</strong> (2)</summary>
 
 | Sprite | Elite | Description |
 |:--:|---|---|
-| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/elites/sBramble/IconBramble.png" width="48" alt="BrambleElite"> | **Bramble** | Attacks made from outside a 4m radius deal 50% less damage. <br>Players who attack from outside the radius are slowed by 25% for 1 second. |
-| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/elites/sRusted/IconRusted.png" width="48" alt="RustedElite"> | **Rusted** | Can only spawn on Monsoon difficulty or higher, on the most expensive non-boss monster cards.<br> Have 4.5x health, 4x damage, 60% cooldown reduction, and drop 10x more gold on death.<br> Periodically create rust spikes beneath players between 10m and 40m away. <br>Rust spikes strike vertically, then horizontally after a short delay.<br> Attacks inflict Rust for 4 seconds, causing the victim to take 10% more damage from all sources. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/elites/sBramble/IconBramble.png" width="48" alt="BrambleElite"> | **Bramble** | - Attacks made from outside a 4m radius deal 50% less damage.<br>- Players who attack from outside the radius are slowed by 25% for 1 second. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/elites/sRusted/IconRusted.png" width="48" alt="RustedElite"> | **Rusted** | - Can only spawn on Monsoon difficulty or higher, on the most expensive non-boss monster cards.<br>- Have 4.5x health, 4x damage, 60% cooldown reduction, and drop 10x more gold on death.<br>- Periodically create rust spikes beneath players between 10m and 40m away.<br>- Rust spikes strike vertically, then horizontally after a short delay.<br>- Attacks inflict Rust for 4 seconds, causing the victim to take 10% more damage from all sources. |
 
 </details>
