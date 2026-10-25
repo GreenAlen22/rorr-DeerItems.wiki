@@ -1,7 +1,7 @@
 Current content reference for DeerItems. Click a category to expand or collapse it.
 
 <details>
-<summary><strong>White items</strong> (24)</summary>
+<summary><strong>White items</strong> (26)</summary>
 
 | Sprite | Item | Pickup | Description |
 |:--:|---|---|---|
@@ -29,6 +29,8 @@ Current content reference for DeerItems. Click a category to expand or collapse 
 | <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/Tankbuster.png" width="48" alt="Tankbuster"> | **Tankbuster** | Periodic crushing blow to enemy health. | Every 5 seconds, your next hit deals an additional 100% (+70% per stack) of base damage and 4% (+2% per stack) of the enemy's maximum health. |
 | <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/ThinWings.png" width="48" alt="Thin Wings"> | **Thin Wings** | Reloads a skill and increases movement speed when interacting with an object. | When interacting with an object, increases movement speed by 15% (+8% per stack), and reduces cooldown of a random skill by 10% for 10 seconds. |
 | <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/UnfocusPrisma.png" width="48" alt="Unfocus Prisma"> | **Unfocus Prisma** | Increases damage to distant enemies. | Increases damage to enemies more than 8 meters away by 40% (+40% per stack). |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/TipJar.png" width="48" alt="Tip Jar"> | **Tip Jar** | Gain more gold. | Gain 15% (+15% per stack) more gold from all sources. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sWhiteItems/Thermos.png" width="48" alt="Thermos"> | **Thermos** | Your positive effects last longer. | Your positive effects last 25% (+25% per stack) longer. Works on boosts from items, equipment and skills. |
 
 </details>
 
@@ -62,7 +64,7 @@ Current content reference for DeerItems. Click a category to expand or collapse 
 </details>
 
 <details>
-<summary><strong>Red items</strong> (16)</summary>
+<summary><strong>Red items</strong> (17)</summary>
 
 | Sprite | Item | Pickup | Description |
 |:--:|---|---|---|
@@ -82,11 +84,12 @@ Current content reference for DeerItems. Click a category to expand or collapse 
 | <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/RustMite.png" width="48" alt="Rust Mite"> | **Rust Mite** | Hits make enemies take more damage. | On hit, has a 100% chance to apply Rust. Each stack of Rust permanently increases damage the target takes from any source by +4% (+4% per stack). |
 | <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/ShineOSun.png" width="48" alt="Shine, O Sun"> | **Shine, O Sun** | Chance to create a sun when killing enemies. | On killing an enemy, has a 22% chance to create a scorching sun, dealing 5% of the enemy's maximum health within a 12m radius (+2.5m per stack) for 5 seconds. |
 | <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/VioletFrenzy.png" width="48" alt="Violet Frenzy"> | **Violet Frenzy** | Killing an elite sends you into a frenzy with near-instant cooldowns. | Killing an elite monster sends you into a berserker state for 8 seconds (+6 seconds per stack). Berserker increases movement speed by 30%, and using a skill reduces the cooldown of other skills by 50%. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sRedItems/GoldStandard.png" width="48" alt="Gold Standard"> | **Gold Standard** | Gold you collect also grants experience. | Every $25 of gold you collect grants 6% (+3% per stack) of the experience needed for the next level. The gold is not spent. Scales with time. |
 
 </details>
 
 <details>
-<summary><strong>Equipment</strong> (5)</summary>
+<summary><strong>Equipment</strong> (7)</summary>
 
 | Sprite | Item | Pickup | Description |
 |:--:|---|---|---|
@@ -95,6 +98,8 @@ Current content reference for DeerItems. Click a category to expand or collapse 
 | <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sEquipments/SoulJar.png" width="48" alt="Soul Jar"> | **Soul Jar** | Summon a shadow assassin that blinks between enemies. | On use, summons a shade for 13 seconds that blinks to the nearest enemy and deals 133% damage. |
 | <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sEquipments/OneArmyMan.png" width="48" alt="One Army Man"> | **One Army Man** | Against legions, we will send you alone. Rip and tear until they are exhausted! | On use, BFG begins playing for 30 seconds. For the first 22 seconds, increases attack speed and damage by 50%, and each kill restores 1.5% of maximum health. For the duration, the number of enemies on the map increases significantly. Summoned enemies grant no experience and yield less gold. |
 | <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sEquipments/TacticalVisor.png" width="48" alt="Tactical Visor"> | **Tactical Visor** | Briefly gain guaranteed crits. | On use, gain +100% Critical Chance for 8 seconds. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sEquipments/Katana.png" width="48" alt="Katana"> | **Katana** | Parry the next attack and strike back. | Enter a parry stance for 1 second. The first attack that hits you is deflected, and you slash enemies around you for 200% of the damage you would have taken. If no enemy is close, the slash hits the nearest enemy within 20m. A successful parry reduces the remaining cooldown by 75%. |
+| <img src="https://raw.githubusercontent.com/GreenAlen22/rorr-DeerItems/main/assets/sprites/items/sEquipments/GlyphPaper.png" width="48" alt="Glyph Paper"> | **Glyph Paper** | Draw a random glyph of fire, ice, light or plants. | Draw a random glyph above you. Fire explodes in front of you for 600% base damage and burns enemies for 5×80% base damage. Ice deals 300% base damage to enemies within 8m and freezes them for 2 seconds. Light blinds enemies within 10m for 6 seconds and heals allies for 20% of their maximum health. Plants root enemies within 8m for 4 seconds and deal 5×80% base damage. |
 
 </details>
 
